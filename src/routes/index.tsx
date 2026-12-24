@@ -100,14 +100,14 @@ export default function HomePage() {
   const [version, setVersion] = useState<string | null>(null)
 
   useEffect(() => {
-    fetch('https://raw.githubusercontent.com/Panos-Jr/SteamLookup/refs/heads/main/version.txt')
+    fetch('https://raw.githubusercontent.com/Panos-Jr/SteamLookup-2/refs/heads/main/version.txt')
       .then((res) => res.text())
       .then((text) => setVersion(text.trim()))
       .catch(() => setVersion(null))
   }, [])
 
   const downloadUrl = version
-    ? `https://github.com/Panos-Jr/SteamLookup/releases/download/${version}/SteamLookup_setup.exe`
+    ? `https://github.com/Panos-Jr/SteamLookup-2/releases/download/${version}/SteamLookup2_setup.exe`
     : '#'
 
   return (
@@ -200,7 +200,7 @@ export default function HomePage() {
           <div className="fade-up fade-up-4" style={{ display: 'flex', justifyContent: 'center', gap: 14, flexWrap: 'wrap' }}>
             <a href={downloadUrl} className="btn-primary">
               <DownloadIcon size={18} />
-              Download SteamLookup_setup.exe
+              Download SteamLookup2_setup.exe
             </a>
             <a href="#features" className="btn-secondary">
               See what it does
