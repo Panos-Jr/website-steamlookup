@@ -306,15 +306,6 @@ export default function HomePage() {
               iconBorder: 'rgba(77,157,224,0.2)',
               iconColor: 'var(--steam-blue)',
             },
-            {
-              href: 'https://discord.gg/pJC8mqQAQC',
-              label: 'Discord',
-              sublabel: 'Join the SteamLookup server',
-              icon: <DiscordIcon size={18} />,
-              iconBg: 'rgba(88,101,242,0.12)',
-              iconBorder: 'rgba(88,101,242,0.3)',
-              iconColor: '#7983f5',
-            },
           ].map((link) => (
             <a
               key={link.label}
@@ -379,7 +370,6 @@ export default function HomePage() {
             <Link to="/privacy" className="link-hover">Privacy Policy</Link>
             <a href="https://github.com/Panos-Jr/website-steamlookup" target="_blank" rel="noopener noreferrer" className="link-hover">GitHub</a>
             <a href="https://github.com/Panos-Jr/website-steamlookup/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" className="link-hover">MIT License</a>
-            <a href="https://discord.gg/pJC8mqQAQC" target="_blank" rel="noopener noreferrer" className="link-hover">Discord</a>
             <a href="https://www.netlify.com" target="_blank" rel="noopener noreferrer" className="link-hover">This site is powered by Netlify</a>
           </div>
         </div>
