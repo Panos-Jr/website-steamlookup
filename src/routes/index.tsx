@@ -107,7 +107,7 @@ export default function HomePage() {
   }, [])
 
   const downloadUrl = version
-    ? `https://github.com/Panos-Jr/SteamLookup-2/releases/download/${version}/SteamLookup2_setup.exe`
+    ? `https://github.com/Panos-Jr/SteamLookup-2/releases/download/${version}/SteamLookup2-setup.exe`
     : '#'
 
   return (
@@ -200,7 +200,7 @@ export default function HomePage() {
           <div className="fade-up fade-up-4" style={{ display: 'flex', justifyContent: 'center', gap: 14, flexWrap: 'wrap' }}>
             <a href={downloadUrl} className="btn-primary">
               <DownloadIcon size={18} />
-              Download SteamLookup2_setup.exe
+              Download SteamLookup2-setup.exe
             </a>
             <a href="#features" className="btn-secondary">
               See what it does
